@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luna Barink · Model</title>
-<meta name="description" content="Portfolio van model Luna Barink.">
+<meta name="description" content="Portfolio of model Luna Barink, based in Amsterdam.">
 <meta property="og:title" content="Luna Barink · Model">
 <meta property="og:image" content="fotos/luna-03.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#1a1a1a; --muted:#777; --gap:18px; }
+  :root { --ink:#1a1a1a; --muted:#777; --gap:26px; --rand:clamp(20px,5vw,80px); }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
   body { font-family:'Montserrat',system-ui,sans-serif; color:var(--ink); background:#fff; font-weight:300; }
@@ -27,7 +27,7 @@
   .intro h2 { font-weight:400; font-size:clamp(20px,2.4vw,28px); letter-spacing:.12em; text-transform:uppercase; }
   .maten { margin-top:14px; font-size:12px; color:#444; letter-spacing:.03em; }
 
-  .grid { display:flex; gap:var(--gap); align-items:flex-start; padding:0 var(--gap) var(--gap); max-width:1800px; margin:0 auto; }
+  .grid { display:flex; gap:var(--gap); align-items:flex-start; padding:0 var(--rand) var(--rand); max-width:1800px; margin:0 auto; }
   .grid .kolom { flex:1; display:flex; flex-direction:column; gap:var(--gap); min-width:0; }
   .grid figure { cursor:zoom-in; overflow:hidden; background:#f3f3f3; }
   .grid img { display:block; width:100%; height:auto; transition:transform .6s ease, opacity .6s ease; opacity:0; }
@@ -59,7 +59,7 @@
   @media (max-width:600px) {
     header { padding-top:28px; }
     nav { gap:18px; }
-    :root { --gap:10px; }
+    :root { --gap:12px; --rand:16px; }
     .intro { padding:36px 16px 28px; }
   }
 </style>
@@ -78,43 +78,43 @@
   <!-- ===== INVULLEN: stad en maten ===== -->
   <div class="intro">
     <h2>Amsterdam</h2>
-    <p class="maten">Lengte: — | Borst: — | Taille: — | Heupen: — | Confectie: — | Schoen: — | Haar: blond | Ogen: blauw</p>
+    <p class="maten">Height: — | Bust: — | Waist: — | Hips: — | Shoe: — | Hair: blonde | Eyes: blue</p>
   </div>
 
   <div class="grid" id="portfolio">
-    <figure><img src="fotos/luna-03.jpg" width="1175" height="1600" alt="Luna Barink, portret studio" loading="lazy"></figure>
-    <figure><img src="fotos/luna-04.jpg" width="1200" height="1438" alt="Luna Barink, editorial op straat" loading="lazy"></figure>
-    <figure><img src="fotos/luna-02.jpg" width="1097" height="1600" alt="Luna Barink, beauty met turquoise make-up" loading="lazy"></figure>
-    <figure><img src="fotos/luna-05.jpg" width="1171" height="1600" alt="Luna Barink, sieraden in blauw licht" loading="lazy"></figure>
-    <figure><img src="fotos/luna-07.jpg" width="1098" height="1600" alt="Luna Barink, witte jurk" loading="lazy"></figure>
-    <figure><img src="fotos/luna-06.jpg" width="1200" height="1428" alt="Luna Barink, zwart-wit in het park" loading="lazy"></figure>
-    <figure><img src="fotos/luna-11.jpg" width="1099" height="1600" alt="Luna Barink, zwarte jumpsuit backstage" loading="lazy"></figure>
-    <figure><img src="fotos/luna-01.jpg" width="1175" height="1600" alt="Luna Barink, portret in de zon" loading="lazy"></figure>
-    <figure><img src="fotos/luna-09.jpg" width="1200" height="1426" alt="Luna Barink, aan de rivier" loading="lazy"></figure>
+    <figure><img src="fotos/luna-03.jpg" width="1175" height="1600" alt="Luna Barink, studio portrait" loading="lazy"></figure>
+    <figure><img src="fotos/luna-04.jpg" width="1200" height="1438" alt="Luna Barink, street editorial" loading="lazy"></figure>
+    <figure><img src="fotos/luna-02.jpg" width="1097" height="1600" alt="Luna Barink, beauty with turquoise make-up" loading="lazy"></figure>
+    <figure><img src="fotos/luna-05.jpg" width="1171" height="1600" alt="Luna Barink, jewellery in blue light" loading="lazy"></figure>
+    <figure><img src="fotos/luna-07.jpg" width="1098" height="1600" alt="Luna Barink, white dress" loading="lazy"></figure>
+    <figure><img src="fotos/luna-06.jpg" width="1200" height="1428" alt="Luna Barink, black and white in the park" loading="lazy"></figure>
+    <figure><img src="fotos/luna-11.jpg" width="1099" height="1600" alt="Luna Barink, black jumpsuit backstage" loading="lazy"></figure>
+    <figure><img src="fotos/luna-01.jpg" width="1175" height="1600" alt="Luna Barink, portrait in the sun" loading="lazy"></figure>
+    <figure><img src="fotos/luna-09.jpg" width="1200" height="1426" alt="Luna Barink, by the river" loading="lazy"></figure>
     <figure><img src="fotos/luna-08.jpg" width="1200" height="1059" alt="Luna Barink, beauty close-up" loading="lazy"></figure>
-    <figure><img src="fotos/luna-10.jpg" width="1200" height="1437" alt="Luna Barink, editorial portret" loading="lazy"></figure>
+    <figure><img src="fotos/luna-10.jpg" width="1200" height="1437" alt="Luna Barink, editorial portrait" loading="lazy"></figure>
   </div>
 
   <section class="tekst" id="contact">
     <h2>Contact</h2>
-    <p>Voor boekingen en samenwerkingen:</p>
+    <p>For bookings and collaborations:</p>
     <div class="contact-lijst">
       <a href="https://instagram.com/lunabarink" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span>@lunabarink</span></a>
-      <a href="tel:+31612345678"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>06 12345678</span></a>
+      <a href="tel:+31612345678"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>+31 6 12345678</span></a>
       <a href="mailto:lunabarink@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>lunabarink@gmail.com</span></a>
     </div>
   </section>
 </main>
 
 <footer>
-  © <span id="jaar"></span> Luna Barink · Gemaakt door <a href="https://lanafix.com" target="_blank" rel="noopener">Lanafix</a>
+  © <span id="jaar"></span> Luna Barink · Made by <a href="https://lanafix.com" target="_blank" rel="noopener">Lanafix</a>
 </footer>
 
 <div class="lb" id="lb" aria-hidden="true">
-  <button class="sluit" aria-label="Sluiten">×</button>
-  <button class="vorige" aria-label="Vorige">‹</button>
+  <button class="sluit" aria-label="Close">×</button>
+  <button class="vorige" aria-label="Previous">‹</button>
   <img alt="">
-  <button class="volgende" aria-label="Volgende">›</button>
+  <button class="volgende" aria-label="Next">›</button>
 </div>
 
 <script>
