@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luna Barink · Model</title>
+<meta name="description" content="Portfolio van model Luna Barink.">
+<meta property="og:title" content="Luna Barink · Model">
+<meta property="og:image" content="fotos/luna-03.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1a1a1a; --muted:#777; --gap:18px; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:'Montserrat',system-ui,sans-serif; color:var(--ink); background:#fff; font-weight:300; }
+  a { color:inherit; text-decoration:none; }
+
+  header { text-align:center; padding:48px 20px 0; position:sticky; top:0; background:rgba(255,255,255,.94); backdrop-filter:blur(6px); z-index:5; padding-bottom:18px; }
+  header h1 { font-weight:400; font-size:clamp(28px,4vw,44px); letter-spacing:.14em; }
+  nav { margin-top:12px; display:flex; justify-content:center; gap:26px; font-size:14px; letter-spacing:.06em; }
+  nav a { color:#555; padding-bottom:2px; border-bottom:1px solid transparent; transition:.2s; }
+  nav a:hover { color:var(--ink); border-color:var(--ink); }
+
+  .intro { text-align:center; padding:56px 20px 44px; }
+  .intro h2 { font-weight:400; font-size:clamp(20px,2.4vw,28px); letter-spacing:.12em; text-transform:uppercase; }
+  .maten { margin-top:14px; font-size:12px; color:#444; letter-spacing:.03em; }
+
+  .grid { display:flex; gap:var(--gap); align-items:flex-start; padding:0 var(--gap) var(--gap); max-width:1800px; margin:0 auto; }
+  .grid .kolom { flex:1; display:flex; flex-direction:column; gap:var(--gap); min-width:0; }
+  .grid figure { cursor:zoom-in; overflow:hidden; background:#f3f3f3; }
+  .grid img { display:block; width:100%; height:auto; transition:transform .6s ease, opacity .6s ease; opacity:0; }
+  .grid img.geladen { opacity:1; }
+  .grid figure:hover img { transform:scale(1.025); }
+
+  section.tekst { max-width:640px; margin:0 auto; padding:90px 24px 20px; text-align:center; }
+  section.tekst h2 { font-weight:400; font-size:22px; letter-spacing:.14em; text-transform:uppercase; margin-bottom:22px; }
+  section.tekst p { line-height:1.8; font-size:15px; color:#333; }
+  .contact-lijst { margin-top:18px; display:grid; gap:10px; font-size:15px; }
+  .contact-lijst a { border-bottom:1px solid #ccc; padding-bottom:1px; }
+  .contact-lijst a:hover { border-color:var(--ink); }
+
+  footer { text-align:center; padding:80px 20px 40px; font-size:11px; color:var(--muted); letter-spacing:.05em; }
+  footer a:hover { color:var(--ink); }
+
+  /* Lightbox */
+  .lb { position:fixed; inset:0; background:rgba(255,255,255,.97); display:none; align-items:center; justify-content:center; z-index:20; }
+  .lb.open { display:flex; }
+  .lb img { max-width:92vw; max-height:90vh; object-fit:contain; }
+  .lb button { position:absolute; background:none; border:0; font:300 34px 'Montserrat',sans-serif; color:#333; cursor:pointer; padding:14px 20px; }
+  .lb .sluit { top:10px; right:14px; font-size:30px; }
+  .lb .vorige { left:6px; top:50%; transform:translateY(-50%); }
+  .lb .volgende { right:6px; top:50%; transform:translateY(-50%); }
+  .lb button:hover { color:#000; }
+
+  @media (max-width:600px) {
+    header { padding-top:28px; }
+    nav { gap:18px; }
+    :root { --gap:10px; }
+    .intro { padding:36px 16px 28px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1><a href="#">LUNA BARINK</a></h1>
+  <nav>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#over">Over</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ===== INVULLEN: stad en maten ===== -->
+  <div class="intro">
+    <h2>Amsterdam</h2>
+    <p class="maten">Lengte: — | Borst: — | Taille: — | Heupen: — | Confectie: — | Schoen: — | Haar: blond | Ogen: blauw</p>
+  </div>
+
+  <div class="grid" id="portfolio">
+    <figure><img src="fotos/luna-03.jpg" width="1175" height="1600" alt="Luna Barink, portret studio" loading="lazy"></figure>
+    <figure><img src="fotos/luna-04.jpg" width="1200" height="1438" alt="Luna Barink, editorial op straat" loading="lazy"></figure>
+    <figure><img src="fotos/luna-02.jpg" width="1097" height="1600" alt="Luna Barink, beauty met turquoise make-up" loading="lazy"></figure>
+    <figure><img src="fotos/luna-05.jpg" width="1171" height="1600" alt="Luna Barink, sieraden in blauw licht" loading="lazy"></figure>
+    <figure><img src="fotos/luna-07.jpg" width="1098" height="1600" alt="Luna Barink, witte jurk" loading="lazy"></figure>
+    <figure><img src="fotos/luna-06.jpg" width="1200" height="1428" alt="Luna Barink, zwart-wit in het park" loading="lazy"></figure>
+    <figure><img src="fotos/luna-11.jpg" width="1099" height="1600" alt="Luna Barink, zwarte jumpsuit backstage" loading="lazy"></figure>
+    <figure><img src="fotos/luna-01.jpg" width="1175" height="1600" alt="Luna Barink, portret in de zon" loading="lazy"></figure>
+    <figure><img src="fotos/luna-09.jpg" width="1200" height="1426" alt="Luna Barink, aan de rivier" loading="lazy"></figure>
+    <figure><img src="fotos/luna-08.jpg" width="1200" height="1059" alt="Luna Barink, beauty close-up" loading="lazy"></figure>
+    <figure><img src="fotos/luna-10.jpg" width="1200" height="1437" alt="Luna Barink, editorial portret" loading="lazy"></figure>
+  </div>
+
+  <!-- ===== INVULLEN: korte bio ===== -->
+  <section class="tekst" id="over">
+    <h2>Over</h2>
+    <p>Luna Barink is een model uit Amsterdam, beschikbaar voor editorial, beauty, sieraden en commerciële shoots in Nederland en daarbuiten.</p>
+  </section>
+
+  <!-- ===== INVULLEN: contactgegevens ===== -->
+  <section class="tekst" id="contact">
+    <h2>Contact</h2>
+    <p>Voor boekingen en samenwerkingen:</p>
+    <div class="contact-lijst">
+      <a href="mailto:naam@voorbeeld.nl">naam@voorbeeld.nl</a>
+      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="jaar"></span> Luna Barink · Gemaakt door <a href="https://lanafix.com" target="_blank" rel="noopener">Lanafix</a>
+</footer>
+
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="sluit" aria-label="Sluiten">×</button>
+  <button class="vorige" aria-label="Vorige">‹</button>
+  <img alt="">
+  <button class="volgende" aria-label="Volgende">›</button>
+</div>
+
+<script>
+  document.getElementById('jaar').textContent = new Date().getFullYear();
+  const imgs = [...document.querySelectorAll('.grid img')];
+  const figs = imgs.map(img => img.parentElement), grid = document.getElementById('portfolio');
+  let kolommen = 0;
+  function verdeel() {
+    const n = innerWidth > 900 ? 3 : innerWidth > 520 ? 2 : 1;
+    if (n === kolommen) return; kolommen = n;
+    const kols = [...Array(n)].map(() => { const k = document.createElement('div'); k.className = 'kolom'; return k; });
+    const hoogte = Array(n).fill(0);
+    figs.forEach(f => {   // volgorde van links naar rechts: steeds in de kortste kolom
+      const img = f.firstElementChild, c = hoogte.indexOf(Math.min(...hoogte));
+      kols[c].appendChild(f); hoogte[c] += img.height / img.width + 0.02;
+    });
+    grid.replaceChildren(...kols);
+  }
+  verdeel(); addEventListener('resize', verdeel);
+  imgs.forEach(img => {
+    if (img.complete) img.classList.add('geladen');
+    else img.addEventListener('load', () => img.classList.add('geladen'));
+  });
+  const lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  let i = 0;
+  const toon = n => { i = (n + imgs.length) % imgs.length; lbImg.src = imgs[i].src; lbImg.alt = imgs[i].alt; };
+  imgs.forEach((img, n) => img.parentElement.addEventListener('click', () => { toon(n); lb.classList.add('open'); }));
+  const sluit = () => lb.classList.remove('open');
+  lb.querySelector('.sluit').onclick = sluit;
+  lb.querySelector('.vorige').onclick = e => { e.stopPropagation(); toon(i - 1); };
+  lb.querySelector('.volgende').onclick = e => { e.stopPropagation(); toon(i + 1); };
+  lb.addEventListener('click', e => { if (e.target === lb) sluit(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') sluit();
+    if (e.key === 'ArrowLeft') toon(i - 1);
+    if (e.key === 'ArrowRight') toon(i + 1);
+  });
+  let sx = 0;
+  lb.addEventListener('touchstart', e => sx = e.touches[0].clientX);
+  lb.addEventListener('touchend', e => { const d = e.changedTouches[0].clientX - sx; if (Math.abs(d) > 50) toon(i + (d < 0 ? 1 : -1)); });
+</script>
+</body>
+</html>
