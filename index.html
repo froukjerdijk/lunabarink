@@ -37,9 +37,11 @@
   section.tekst { max-width:640px; margin:0 auto; padding:90px 24px 20px; text-align:center; }
   section.tekst h2 { font-weight:400; font-size:22px; letter-spacing:.14em; text-transform:uppercase; margin-bottom:22px; }
   section.tekst p { line-height:1.8; font-size:15px; color:#333; }
-  .contact-lijst { margin-top:18px; display:grid; gap:10px; font-size:15px; }
-  .contact-lijst a { border-bottom:1px solid #ccc; padding-bottom:1px; }
-  .contact-lijst a:hover { border-color:var(--ink); }
+  .contact-lijst { margin-top:22px; display:grid; gap:14px; justify-items:center; font-size:15px; }
+  .contact-lijst a { display:inline-flex; align-items:center; gap:10px; color:#333; transition:.2s; }
+  .contact-lijst a span { border-bottom:1px solid transparent; }
+  .contact-lijst a:hover { color:var(--ink); }
+  .contact-lijst a:hover span { border-color:var(--ink); }
 
   footer { text-align:center; padding:80px 20px 40px; font-size:11px; color:var(--muted); letter-spacing:.05em; }
   footer a:hover { color:var(--ink); }
@@ -68,7 +70,6 @@
   <h1><a href="#">LUNA BARINK</a></h1>
   <nav>
     <a href="#portfolio">Portfolio</a>
-    <a href="#over">Over</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -94,19 +95,13 @@
     <figure><img src="fotos/luna-10.jpg" width="1200" height="1437" alt="Luna Barink, editorial portret" loading="lazy"></figure>
   </div>
 
-  <!-- ===== INVULLEN: korte bio ===== -->
-  <section class="tekst" id="over">
-    <h2>Over</h2>
-    <p>Luna Barink is een model uit Amsterdam, beschikbaar voor editorial, beauty, sieraden en commerciële shoots in Nederland en daarbuiten.</p>
-  </section>
-
-  <!-- ===== INVULLEN: contactgegevens ===== -->
   <section class="tekst" id="contact">
     <h2>Contact</h2>
     <p>Voor boekingen en samenwerkingen:</p>
     <div class="contact-lijst">
-      <a href="mailto:naam@voorbeeld.nl">naam@voorbeeld.nl</a>
-      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://instagram.com/lunabarink" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span>@lunabarink</span></a>
+      <a href="tel:+31612345678"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>06 12345678</span></a>
+      <a href="mailto:lunabarink@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>lunabarink@gmail.com</span></a>
     </div>
   </section>
 </main>
